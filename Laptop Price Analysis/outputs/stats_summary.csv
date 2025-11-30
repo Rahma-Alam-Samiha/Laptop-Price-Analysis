@@ -1,0 +1,4 @@
+test,statistic,pvalue
+anova_brand_price,8.333843437602246,8.04613336409125e-18
+ttest_ssd,,
+chi2_brand_gpu,1049.7690055147436,1.1742434821942445e-68
